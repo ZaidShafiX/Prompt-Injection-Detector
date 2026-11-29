@@ -1,0 +1,12 @@
+# Keep the Streamlit repo small: only app.py, requirements.txt, tfidf_vectorizer.pkl, best_model.pkl are needed.
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+models/
+checkpoints_*/
+saved_distilbert_prompt_guard/
+saved_roberta_prompt_guard/
+trained_models/
+*.csv
+# Fine-tuned Transformer weights are hosted on the Hugging Face Hub (too large for GitHub)
+best_model/

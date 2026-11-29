@@ -1,0 +1,10 @@
+{
+  "model_type": "transformer",
+  "model_name": "DistilBERT (Lightweight)",
+  "base_model": "distilbert/distilbert-base-uncased",
+  "local_dir": "best_model",
+  "hf_repo_id": "zaidshafi/prompt-injection-detector",
+  "max_length": 128,
+  "test_accuracy": 0.996,
+  "test_f1_injection": 0.9934
+}
